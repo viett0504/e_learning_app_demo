@@ -1,0 +1,3 @@
+class AppConfig {
+  static const String webViewDomain = "https://bikes-shop-tau.vercel.app/?fbclid=IwY2xjawQnPnxleHRuA2FlbQIxMABicmlkETFqc1FDS2JScDBLcnJWb0JNc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvK-CQ8Dv4tjDrN22Dx7_5EdUBCMUjHXc1JlgRqS0TaTUHrozsf8mRhVhUUr_aem_qBQrjwMW9vPH3ph_mDm9fA";
+}
